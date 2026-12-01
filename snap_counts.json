@@ -1,22 +1,24 @@
 {
   "schema_version": "GK_SNAPS_V1",
-  "generated_at": "2026-11-30T22:27:33.084149+00:00",
+  "generated_at": "2026-12-01T07:50:47.420459+00:00",
   "league_id": "1382401291862437888",
   "season": "2026",
-  "current_week": 12,
+  "current_week": 13,
   "snap_status": {
     "fetch_ok": true,
     "source": "nflverse/PFR",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
     "id_crosswalk_source_url": "https://raw.githubusercontent.com/dynastyprocess/data/master/files/db_playerids.csv",
     "weeks_refreshed": [
-      10,
       11,
-      12
+      12,
+      13
     ],
     "published_week_count": 12,
-    "published_player_week_records": 13089,
-    "fetch_errors": []
+    "published_player_week_records": 13091,
+    "fetch_errors": [
+      "week 13: no snap rows available; existing history preserved"
+    ]
   },
   "weekly_snaps": {
     "1": {
@@ -305194,6 +305196,33 @@
         "primary_snap_pct": 0.5,
         "source": "nflverse/PFR"
       },
+      "13965": {
+        "season": 2026,
+        "week": 11,
+        "game_type": "REG",
+        "game_id": "2026_11_IND_HOU",
+        "pfr_game_id": "202611190htx",
+        "full_name": "Kenneth Harris",
+        "pfr_player_id": "HarrKe03",
+        "source_position": "CB",
+        "team": "IND",
+        "opponent": "HOU",
+        "off_snaps": 0,
+        "off_snap_pct": 0.0,
+        "def_snaps": 28,
+        "def_snap_pct": 0.42,
+        "st_snaps": 1,
+        "st_snap_pct": 0.05,
+        "team_off_snaps": 50,
+        "team_def_snaps": 66,
+        "team_st_snaps": 21,
+        "player_id": "13965",
+        "match_quality": "NameTeam",
+        "primary_unit": "DEF",
+        "primary_snaps": 28,
+        "primary_snap_pct": 0.42,
+        "source": "nflverse/PFR"
+      },
       "12691": {
         "season": 2026,
         "week": 11,
@@ -312424,6 +312453,33 @@
         "team_def_snaps": 67,
         "team_st_snaps": 24,
         "player_id": "5098",
+        "match_quality": "Exact",
+        "primary_unit": "DEF",
+        "primary_snaps": 7,
+        "primary_snap_pct": 0.1,
+        "source": "nflverse/PFR"
+      },
+      "11842": {
+        "season": 2026,
+        "week": 11,
+        "game_type": "REG",
+        "game_id": "2026_11_MIN_SF",
+        "pfr_game_id": "202611220sfo",
+        "full_name": "Tatum Bethune",
+        "pfr_player_id": "BethTa00",
+        "source_position": "LB",
+        "team": "SF",
+        "opponent": "MIN",
+        "off_snaps": 0,
+        "off_snap_pct": 0.0,
+        "def_snaps": 7,
+        "def_snap_pct": 0.1,
+        "st_snaps": 11,
+        "st_snap_pct": 0.46,
+        "team_off_snaps": 54,
+        "team_def_snaps": 67,
+        "team_st_snaps": 24,
+        "player_id": "11842",
         "match_quality": "Exact",
         "primary_unit": "DEF",
         "primary_snaps": 7,
@@ -355554,14 +355610,14 @@
     },
     "13965": {
       "player_id": "13965",
-      "latest_snap_week": 9,
-      "latest_primary_snaps": 40,
-      "latest_primary_snap_pct": 0.51,
-      "last3_primary_snap_pct": 0.396667,
+      "latest_snap_week": 11,
+      "latest_primary_snaps": 28,
+      "latest_primary_snap_pct": 0.42,
+      "last3_primary_snap_pct": 0.44,
       "last3_weeks": [
-        7,
         8,
-        9
+        9,
+        11
       ]
     },
     "13373": {
@@ -371092,13 +371148,14 @@
     },
     "11842": {
       "player_id": "11842",
-      "latest_snap_week": 7,
-      "latest_primary_snaps": 0,
-      "latest_primary_snap_pct": 0.0,
-      "last3_primary_snap_pct": 0.0,
+      "latest_snap_week": 11,
+      "latest_primary_snaps": 7,
+      "latest_primary_snap_pct": 0.1,
+      "last3_primary_snap_pct": 0.033333,
       "last3_weeks": [
         6,
-        7
+        7,
+        11
       ]
     },
     "4219": {
@@ -446320,30 +446377,6 @@
         "game_type": "REG",
         "game_id": "2026_11_IND_HOU",
         "pfr_game_id": "202611190htx",
-        "full_name": "Kenneth Harris",
-        "normalized_name": "kenneth harris",
-        "pfr_player_id": "HarrKe03",
-        "source_position": "CB",
-        "team": "IND",
-        "opponent": "HOU",
-        "off_snaps": 0,
-        "off_snap_pct": 0.0,
-        "def_snaps": 28,
-        "def_snap_pct": 0.42,
-        "st_snaps": 1,
-        "st_snap_pct": 0.05,
-        "team_off_snaps": 50,
-        "team_def_snaps": 66,
-        "team_st_snaps": 21,
-        "player_id": null,
-        "match_quality": "Unmatched"
-      },
-      {
-        "season": 2026,
-        "week": 11,
-        "game_type": "REG",
-        "game_id": "2026_11_IND_HOU",
-        "pfr_game_id": "202611190htx",
         "full_name": "Rigoberto Sanchez",
         "normalized_name": "rigoberto sanchez",
         "pfr_player_id": "SancRi00",
@@ -448036,30 +448069,6 @@
         "def_snap_pct": 0.0,
         "st_snaps": 5,
         "st_snap_pct": 0.21,
-        "team_off_snaps": 54,
-        "team_def_snaps": 67,
-        "team_st_snaps": 24,
-        "player_id": null,
-        "match_quality": "Unmatched"
-      },
-      {
-        "season": 2026,
-        "week": 11,
-        "game_type": "REG",
-        "game_id": "2026_11_MIN_SF",
-        "pfr_game_id": "202611220sfo",
-        "full_name": "Tatum Bethune",
-        "normalized_name": "tatum bethune",
-        "pfr_player_id": "BethTa00",
-        "source_position": "LB",
-        "team": "SF",
-        "opponent": "MIN",
-        "off_snaps": 0,
-        "off_snap_pct": 0.0,
-        "def_snaps": 7,
-        "def_snap_pct": 0.1,
-        "st_snaps": 11,
-        "st_snap_pct": 0.46,
         "team_off_snaps": 54,
         "team_def_snaps": 67,
         "team_st_snaps": 24,
