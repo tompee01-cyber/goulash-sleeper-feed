@@ -1,22 +1,24 @@
 {
   "schema_version": "GK_SNAPS_V1",
-  "generated_at": "2026-12-08T04:18:29.867413+00:00",
+  "generated_at": "2026-12-08T08:28:02.068436+00:00",
   "league_id": "1382401291862437888",
   "season": "2026",
-  "current_week": 13,
+  "current_week": 14,
   "snap_status": {
     "fetch_ok": true,
     "source": "nflverse/PFR",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
     "id_crosswalk_source_url": "https://raw.githubusercontent.com/dynastyprocess/data/master/files/db_playerids.csv",
     "weeks_refreshed": [
-      11,
       12,
-      13
+      13,
+      14
     ],
     "published_week_count": 13,
     "published_player_week_records": 14130,
-    "fetch_errors": []
+    "fetch_errors": [
+      "week 14: no snap rows available; existing history preserved"
+    ]
   },
   "weekly_snaps": {
     "1": {
