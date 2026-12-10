@@ -1,6 +1,6 @@
 {
   "schema_version": "GK_SNAPS_V1",
-  "generated_at": "2026-12-09T20:45:09.139476+00:00",
+  "generated_at": "2026-12-10T09:30:27.063581+00:00",
   "league_id": "1382401291862437888",
   "season": "2026",
   "current_week": 14,
@@ -15,7 +15,7 @@
       14
     ],
     "published_week_count": 13,
-    "published_player_week_records": 14196,
+    "published_player_week_records": 14198,
     "fetch_errors": [
       "week 14: no snap rows available; existing history preserved"
     ]
@@ -343673,6 +343673,33 @@
         "primary_snap_pct": 0.09,
         "source": "nflverse/PFR"
       },
+      "7496": {
+        "season": 2026,
+        "week": 12,
+        "game_type": "REG",
+        "game_id": "2026_12_NYG_IND",
+        "pfr_game_id": "202611290clt",
+        "full_name": "Nick Westbrook-Ikhine",
+        "pfr_player_id": "WestNi00",
+        "source_position": "WR",
+        "team": "IND",
+        "opponent": "NYG",
+        "off_snaps": 4,
+        "off_snap_pct": 0.06,
+        "def_snaps": 0,
+        "def_snap_pct": 0.0,
+        "st_snaps": 16,
+        "st_snap_pct": 0.47,
+        "team_off_snaps": 64,
+        "team_def_snaps": 56,
+        "team_st_snaps": 33,
+        "player_id": "7496",
+        "match_quality": "Exact",
+        "primary_unit": "OFF",
+        "primary_snaps": 4,
+        "primary_snap_pct": 0.06,
+        "source": "nflverse/PFR"
+      },
       "13339": {
         "season": 2026,
         "week": 12,
@@ -353013,6 +353040,33 @@
         "primary_unit": "DEF",
         "primary_snaps": 24,
         "primary_snap_pct": 0.41,
+        "source": "nflverse/PFR"
+      },
+      "8654": {
+        "season": 2026,
+        "week": 12,
+        "game_type": "REG",
+        "game_id": "2026_12_TEN_JAX",
+        "pfr_game_id": "202611290jax",
+        "full_name": "Timmy Horne",
+        "pfr_player_id": "HornTi00",
+        "source_position": "DT",
+        "team": "TEN",
+        "opponent": "JAX",
+        "off_snaps": 0,
+        "off_snap_pct": 0.0,
+        "def_snaps": 21,
+        "def_snap_pct": 0.36,
+        "st_snaps": 7,
+        "st_snap_pct": 0.25,
+        "team_off_snaps": 70,
+        "team_def_snaps": 59,
+        "team_st_snaps": 28,
+        "player_id": "8654",
+        "match_quality": "Exact",
+        "primary_unit": "DEF",
+        "primary_snaps": 21,
+        "primary_snap_pct": 0.36,
         "source": "nflverse/PFR"
       },
       "8333": {
@@ -398833,14 +398887,14 @@
     },
     "7496": {
       "player_id": "7496",
-      "latest_snap_week": 11,
-      "latest_primary_snaps": 2,
-      "latest_primary_snap_pct": 0.04,
-      "last3_primary_snap_pct": 0.11,
+      "latest_snap_week": 12,
+      "latest_primary_snaps": 4,
+      "latest_primary_snap_pct": 0.06,
+      "last3_primary_snap_pct": 0.096667,
       "last3_weeks": [
-        5,
         10,
-        11
+        11,
+        12
       ]
     },
     "11066": {
@@ -400966,14 +401020,14 @@
     },
     "8654": {
       "player_id": "8654",
-      "latest_snap_week": 10,
-      "latest_primary_snaps": 39,
-      "latest_primary_snap_pct": 0.53,
-      "last3_primary_snap_pct": 0.383333,
+      "latest_snap_week": 12,
+      "latest_primary_snaps": 21,
+      "latest_primary_snap_pct": 0.36,
+      "last3_primary_snap_pct": 0.433333,
       "last3_weeks": [
-        7,
         8,
-        10
+        10,
+        12
       ]
     },
     "7607": {
@@ -485512,30 +485566,6 @@
         "game_type": "REG",
         "game_id": "2026_12_NYG_IND",
         "pfr_game_id": "202611290clt",
-        "full_name": "Nick Westbrook-Ikhine",
-        "normalized_name": "nick westbrook ikhine",
-        "pfr_player_id": "WestNi00",
-        "source_position": "WR",
-        "team": "IND",
-        "opponent": "NYG",
-        "off_snaps": 4,
-        "off_snap_pct": 0.06,
-        "def_snaps": 0,
-        "def_snap_pct": 0.0,
-        "st_snaps": 16,
-        "st_snap_pct": 0.47,
-        "team_off_snaps": 64,
-        "team_def_snaps": 56,
-        "team_st_snaps": 33,
-        "player_id": null,
-        "match_quality": "Unmatched"
-      },
-      {
-        "season": 2026,
-        "week": 12,
-        "game_type": "REG",
-        "game_id": "2026_12_NYG_IND",
-        "pfr_game_id": "202611290clt",
         "full_name": "Dalton Tucker",
         "normalized_name": "dalton tucker",
         "pfr_player_id": "TuckDa00",
@@ -487540,30 +487570,6 @@
         "def_snap_pct": 0.0,
         "st_snaps": 2,
         "st_snap_pct": 0.07,
-        "team_off_snaps": 70,
-        "team_def_snaps": 59,
-        "team_st_snaps": 28,
-        "player_id": null,
-        "match_quality": "Unmatched"
-      },
-      {
-        "season": 2026,
-        "week": 12,
-        "game_type": "REG",
-        "game_id": "2026_12_TEN_JAX",
-        "pfr_game_id": "202611290jax",
-        "full_name": "Timmy Horne",
-        "normalized_name": "timmy horne",
-        "pfr_player_id": "HornTi00",
-        "source_position": "DT",
-        "team": "TEN",
-        "opponent": "JAX",
-        "off_snaps": 0,
-        "off_snap_pct": 0.0,
-        "def_snaps": 21,
-        "def_snap_pct": 0.36,
-        "st_snaps": 7,
-        "st_snap_pct": 0.25,
         "team_off_snaps": 70,
         "team_def_snaps": 59,
         "team_st_snaps": 28,
