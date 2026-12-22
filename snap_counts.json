@@ -1,6 +1,6 @@
 {
   "schema_version": "GK_SNAPS_V1",
-  "generated_at": "2026-12-22T16:41:03.345943+00:00",
+  "generated_at": "2026-12-22T22:58:49.664884+00:00",
   "league_id": "1382401291862437888",
   "season": "2026",
   "current_week": 16,
@@ -15,7 +15,7 @@
       16
     ],
     "published_week_count": 15,
-    "published_player_week_records": 16495,
+    "published_player_week_records": 16493,
     "fetch_errors": [
       "week 16: no snap rows available; existing history preserved"
     ]
@@ -397353,33 +397353,6 @@
         "primary_snap_pct": 0.36,
         "source": "nflverse/PFR"
       },
-      "8500": {
-        "season": 2026,
-        "week": 14,
-        "game_type": "REG",
-        "game_id": "2026_14_KC_CIN",
-        "pfr_game_id": "202612130cin",
-        "full_name": "John FitzPatrick",
-        "pfr_player_id": "FitzJo00",
-        "source_position": "TE",
-        "team": "KC",
-        "opponent": "CIN",
-        "off_snaps": 0,
-        "off_snap_pct": 0.0,
-        "def_snaps": 0,
-        "def_snap_pct": 0.0,
-        "st_snaps": 7,
-        "st_snap_pct": 0.28,
-        "team_off_snaps": 62,
-        "team_def_snaps": 73,
-        "team_st_snaps": 25,
-        "player_id": "8500",
-        "match_quality": "Exact",
-        "primary_unit": "OFF",
-        "primary_snaps": 0,
-        "primary_snap_pct": 0.0,
-        "source": "nflverse/PFR"
-      },
       "13419": {
         "season": 2026,
         "week": 14,
@@ -420274,33 +420247,6 @@
         "player_id": "12939",
         "match_quality": "Exact",
         "primary_unit": "OFF",
-        "primary_snaps": 0,
-        "primary_snap_pct": 0.0,
-        "source": "nflverse/PFR"
-      },
-      "12922": {
-        "season": 2026,
-        "week": 15,
-        "game_type": "REG",
-        "game_id": "2026_15_CIN_CAR",
-        "pfr_game_id": "202612200car",
-        "full_name": "Ja'Markis Weston",
-        "pfr_player_id": "WestJa02",
-        "source_position": "LB",
-        "team": "CAR",
-        "opponent": "CIN",
-        "off_snaps": 0,
-        "off_snap_pct": 0.0,
-        "def_snaps": 0,
-        "def_snap_pct": 0.0,
-        "st_snaps": 18,
-        "st_snap_pct": 0.62,
-        "team_off_snaps": 72,
-        "team_def_snaps": 63,
-        "team_st_snaps": 29,
-        "player_id": "12922",
-        "match_quality": "NameTeam",
-        "primary_unit": "DEF",
         "primary_snaps": 0,
         "primary_snap_pct": 0.0,
         "source": "nflverse/PFR"
@@ -464472,13 +464418,12 @@
     },
     "12922": {
       "player_id": "12922",
-      "latest_snap_week": 15,
+      "latest_snap_week": 11,
       "latest_primary_snaps": 0,
       "latest_primary_snap_pct": 0.0,
       "last3_primary_snap_pct": 0.0,
       "last3_weeks": [
-        11,
-        15
+        11
       ]
     },
     "12229": {
@@ -465058,13 +465003,12 @@
     },
     "8500": {
       "player_id": "8500",
-      "latest_snap_week": 14,
-      "latest_primary_snaps": 0,
-      "latest_primary_snap_pct": 0.0,
-      "last3_primary_snap_pct": 0.015,
+      "latest_snap_week": 13,
+      "latest_primary_snaps": 2,
+      "latest_primary_snap_pct": 0.03,
+      "last3_primary_snap_pct": 0.03,
       "last3_weeks": [
-        13,
-        14
+        13
       ]
     },
     "1264": {
@@ -560353,6 +560297,30 @@
         "game_type": "REG",
         "game_id": "2026_14_KC_CIN",
         "pfr_game_id": "202612130cin",
+        "full_name": "John FitzPatrick",
+        "normalized_name": "john fitzpatrick",
+        "pfr_player_id": "FitzJo00",
+        "source_position": "TE",
+        "team": "KC",
+        "opponent": "CIN",
+        "off_snaps": 0,
+        "off_snap_pct": 0.0,
+        "def_snaps": 0,
+        "def_snap_pct": 0.0,
+        "st_snaps": 7,
+        "st_snap_pct": 0.28,
+        "team_off_snaps": 62,
+        "team_def_snaps": 73,
+        "team_st_snaps": 25,
+        "player_id": null,
+        "match_quality": "Unmatched"
+      },
+      {
+        "season": 2026,
+        "week": 14,
+        "game_type": "REG",
+        "game_id": "2026_14_KC_CIN",
+        "pfr_game_id": "202612130cin",
         "full_name": "James Winchester",
         "normalized_name": "james winchester",
         "pfr_player_id": "WincJa00",
@@ -565767,6 +565735,30 @@
         "def_snap_pct": 0.0,
         "st_snaps": 7,
         "st_snap_pct": 0.24,
+        "team_off_snaps": 72,
+        "team_def_snaps": 63,
+        "team_st_snaps": 29,
+        "player_id": null,
+        "match_quality": "Unmatched"
+      },
+      {
+        "season": 2026,
+        "week": 15,
+        "game_type": "REG",
+        "game_id": "2026_15_CIN_CAR",
+        "pfr_game_id": "202612200car",
+        "full_name": "Ja'Markis Weston",
+        "normalized_name": "ja markis weston",
+        "pfr_player_id": "WestJa02",
+        "source_position": "LB",
+        "team": "CAR",
+        "opponent": "CIN",
+        "off_snaps": 0,
+        "off_snap_pct": 0.0,
+        "def_snaps": 0,
+        "def_snap_pct": 0.0,
+        "st_snaps": 18,
+        "st_snap_pct": 0.62,
         "team_off_snaps": 72,
         "team_def_snaps": 63,
         "team_st_snaps": 29,
